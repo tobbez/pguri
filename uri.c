@@ -53,6 +53,7 @@ parse_uri(const char *s, UriUriA *urip, int failure_critical)
 
 /* Report an error to the user if the uri fails to parse (this used to be the only behaviour) */
 static int
+__attribute__((unused))
 parse_uri_error(const char *s, UriUriA *urip)
 {
 	return parse_uri(s, urip, 1);
