@@ -1,4 +1,3 @@
-PG_CONFIG = pg_config
 PKG_CONFIG = pkg-config
 
 EXTENSION = uri
@@ -12,5 +11,6 @@ SHLIB_LINK += $(shell $(PKG_CONFIG) --libs liburiparser)
 REGRESS = init test escape
 REGRESS_OPTS = --inputdir=test
 
+PG_CONFIG ?= pg_config
 PGXS := $(shell $(PG_CONFIG) --pgxs)
 include $(PGXS)
