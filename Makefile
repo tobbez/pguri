@@ -5,7 +5,7 @@ MODULE_big = uri
 OBJS = uri.o
 DATA = uri--1.2.sql
 
-PG_CPPFLAGS += $(shell $(PKG_CONFIG) --cflags-only-I liburiparser) -Wno-int-conversion
+PG_CPPFLAGS += $(shell $(PKG_CONFIG) --cflags-only-I liburiparser)
 SHLIB_LINK += $(shell $(PKG_CONFIG) --libs liburiparser)
 
 REGRESS = init test escape
